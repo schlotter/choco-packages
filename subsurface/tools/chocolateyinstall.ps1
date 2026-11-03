@@ -1,6 +1,6 @@
 ﻿$ErrorActionPreference = 'Stop'
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://subsurface-divelog.org/downloads/subsurface-6.0.5707-CICD-release-installer.exe'
+$url        = 'https://subsurface-divelog.org/downloads/Subsurface-6.0.5738-CICD-release-installer.exe'
 
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
@@ -10,7 +10,7 @@ $packageArgs = @{
 
   softwareName  = 'subsurface*'
 
-  checksum      = 'C1440837F0D3343356A2998471685CFB8E510E3E92DD8D51D1981A05B042DAAD'
+  checksum      = 'A649C0A1F84946E938E7BBD1BF9D93A546E66C790AEBF3E528E6FB2A9EE2FE8D'
   checksumType  = 'sha256'
 
   silentArgs    = '/S'
