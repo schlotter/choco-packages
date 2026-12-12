@@ -1,0 +1,3 @@
+# Chocolatey build output and AU downloads
+*.nupkg
+/subsurface/tools/*.exe
